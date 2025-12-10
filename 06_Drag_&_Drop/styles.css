@@ -1,0 +1,31 @@
+body {
+  background:#f4f4f4;
+  padding:40px;
+  font-family:Inter;
+}
+
+#board {
+  display:flex;
+  gap:20px;
+  justify-content:center;
+}
+
+.column {
+  background:white;
+  width:260px;
+  padding:15px;
+  border-radius:12px;
+  box-shadow:0 5px 20px rgba(0,0,0,.1);
+}
+
+.column h2 {
+  margin-bottom:15px;
+}
+
+.task {
+  background:#dfe6e9;
+  padding:10px;
+  margin-bottom:10px;
+  border-radius:8px;
+  cursor:grab;
+}
